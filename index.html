@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bandaru Sharani | AI Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#0f172a,#2563eb);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    margin-top:10px;
+    font-size:1.2rem;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+section{
+    padding:60px 0;
+}
+
+h2{
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+.about,
+.skills,
+.contact{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.skills-list{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.skill{
+    background:#2563eb;
+    color:white;
+    padding:10px 15px;
+    border-radius:20px;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.project-card{
+    background:white;
+    border-radius:12px;
+    padding:25px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-5px);
+}
+
+.project-card h3{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+.project-card p{
+    margin-bottom:12px;
+}
+
+.btn{
+    display:inline-block;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    padding:10px 15px;
+    border-radius:6px;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+}
+
+footer{
+    text-align:center;
+    background:#0f172a;
+    color:white;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Bandaru Sharani</h1>
+    <p>B.Tech CSE Student | AI & ML Enthusiast | Python Developer</p>
+    <p>Building AI Solutions with Machine Learning, Computer Vision and NLP</p>
+</header>
+
+<div class="container">
+
+<section>
+    <div class="about">
+        <h2>About Me</h2>
+        <p>
+            I am a Computer Science Engineering student passionate about
+            Artificial Intelligence, Machine Learning, Deep Learning and
+            Software Development. Through my Decodo Labs Internship,
+            I developed real-world AI projects including chatbots,
+            recommendation systems, classification models and image recognition systems.
+        </p>
+    </div>
+</section>
+
+<section>
+    <div class="skills">
+        <h2>Technical Skills</h2>
+        <div class="skills-list">
+            <span class="skill">Python</span>
+            <span class="skill">Java</span>
+            <span class="skill">SQL</span>
+            <span class="skill">Machine Learning</span>
+            <span class="skill">Deep Learning</span>
+            <span class="skill">TensorFlow</span>
+            <span class="skill">Keras</span>
+            <span class="skill">Scikit-Learn</span>
+            <span class="skill">Computer Vision</span>
+            <span class="skill">NLP</span>
+            <span class="skill">GitHub</span>
+            <span class="skill">VS Code</span>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Projects</h2>
+
+    <div class="projects">
+
+        <div class="project-card">
+            <h3>Rule-Based Chatbot</h3>
+            <p>
+                Developed a chatbot using Python that responds to user queries
+                through keyword matching and predefined rules.
+            </p>
+
+            <p><strong>Technologies:</strong> Python</p>
+
+            <a class="btn" href="https://github.com/bandarusharani131-debug/Rule-Based-Chatbot" target="_blank">
+                View Project
+            </a>
+        </div>
+
+        <div class="project-card">
+            <h3>Data Classification Using AI</h3>
+            <p>
+                Built a machine learning classification system capable of
+                categorizing data into predefined classes using supervised learning.
+            </p>
+
+            <p><strong>Technologies:</strong> Python, Pandas, Scikit-Learn</p>
+
+            <a class="btn" href="https://github.com/bandarusharani131-debug/Data-Classification-Using-AI" target="_blank">
+                View Project
+            </a>
+        </div>
+
+        <div class="project-card">
+            <h3>Recommendation System Using AI</h3>
+            <p>
+                Created a recommendation engine that suggests items based on
+                user preferences and behavior patterns.
+            </p>
+
+            <p><strong>Technologies:</strong> Python, Machine Learning</p>
+
+            <a class="btn" href="https://github.com/bandarusharani131-debug/Recommendation-System-Using-AI" target="_blank">
+                View Project
+            </a>
+        </div>
+
+        <div class="project-card">
+            <h3>Image Recognition Using AI</h3>
+            <p>
+                Developed an image classification system using TensorFlow
+                and MobileNetV2 capable of recognizing objects from images.
+            </p>
+
+            <p><strong>Result:</strong></p>
+            <p>
+                golden_retriever : 88.95% <br>
+                collie : 1.22% <br>
+                Leonberg : 0.60%
+            </p>
+
+            <p><strong>Technologies:</strong> Python, TensorFlow, Keras</p>
+
+            <a class="btn" href="https://github.com/bandarusharani131-debug/image-recognition" target="_blank">
+                View Project
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <div class="about">
+        <h2>Education</h2>
+        <p>
+            Bachelor of Technology (B.Tech)<br>
+            Computer Science Engineering
+        </p>
+    </div>
+</section>
+
+<section>
+    <div class="about">
+        <h2>Certifications</h2>
+        <ul>
+            <li>Decodo Labs AI Internship</li>
+            <li>IBM Generative AI Courses</li>
+           <li> Thiranix Web development Internship</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <div class="contact">
+        <h2>Contact</h2>
+        <p><strong>GitHub:</strong> github.com/bandarusharani131-debug</p>
+        <p><strong>LinkedIn:</strong> https://www.linkedin.com/in/bandaru-sharani-82175b413/</p>
+        <p><strong>Email:</strong> bandarusharani131@gmail.com</p>
+    </div>
+</section>
+
+</div>
+
+<footer>
+    <p>© 2026 Bandaru Sharani | AI & Machine Learning Portfolio</p>
+</footer>
+
+</body>
+</html>
